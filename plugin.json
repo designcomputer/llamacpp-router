@@ -3,5 +3,5 @@
 	"name": "designcomputer.llamacpp-router",
 	"version": "0.1.0",
 	"title": "llama.cpp router",
-	"description": "A model provider for a shared llama.cpp development host: lists presets with live loaded state and runs unloaded presets on the router's loaded model, so sessions do not fail just because their defaults name a model that is not loaded."
+	"description": "Independent Pi Roam plugin for a shared llama.cpp development host: lists presets with live loaded state and runs unloaded presets on the router's loaded model. Created for our own use and shared for others; Pi Roam is currently in alpha release."
 }

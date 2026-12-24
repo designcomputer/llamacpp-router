@@ -1,5 +1,7 @@
 # llama.cpp router
 
+> **Independent Pi Roam plugin:** designcomputer created this plugin to solve our own shared-development-host problem. We are sharing it for others who might find it useful. **Pi Roam is currently in alpha release**, so APIs and compatibility may change. This is not an official Pi Roam or Earendil release.
+
 A Pi Roam model provider for a llama.cpp router fronting one llama.cpp model host. It lists the router's presets from its OpenAI-compatible `/v1/models` endpoint, including their live loaded/unloaded state. When a session requests a preset that is not loaded, the plugin sends that request to the first currently loaded model in router order instead of returning `400: model is not loaded`.
 
 ## Why this plugin exists
